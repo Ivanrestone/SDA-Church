@@ -51,7 +51,7 @@ export function AppointmentSection({ prayerImage }: AppointmentSectionProps) {
           </motion.button>
 
           <p className="text-gray-300 mt-6 text-sm">
-            You can also reach us at (214) 555-1234 or email us at info@dallasfirstsda.org
+            You can also reach us at (214) 555-1234 or email us at info@Aglayanfirstsda.org
           </p>
         </motion.div>
       </div>

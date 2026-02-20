@@ -44,7 +44,7 @@ export function Serve() {
 
             <p className="text-lg text-white/80 mb-12 leading-relaxed">
               Whether you have a heart for children, a gift for hospitality, skills in music, 
-              or a passion for community outreach, there's a place for you to serve at Dallas First SDA.
+              or a passion for community outreach, there's a place for you to serve at Aglayan SDA.
             </p>
 
             <motion.a

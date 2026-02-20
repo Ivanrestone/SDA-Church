@@ -112,14 +112,14 @@ export function ServiceTimes() {
           >
             <div className="bg-white rounded-2xl overflow-hidden shadow-2xl h-full">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3352.8!2d-96.7836!3d32.8089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzLCsDQ4JzMyLjAiTiA5NsKwNDcnMDEuMCJX!5e0!3m2!1sen!2sus!4v1234567890"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d493.80354889285775!2d125.13345311833052!3d8.057709769321887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32ff0164ec3dfe01%3A0x6303e9e2a41bd5a7!2sAglayan%20Seventh-Day%20Adventist%20Church!5e0!3m2!1sen!2sph!4v1771567319282!5m2!1sen!2sph"
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: '600px' }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Dallas First SDA Church Location"
+                title="Aglayan Church Location"
               ></iframe>
             </div>
           </motion.div>

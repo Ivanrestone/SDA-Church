@@ -36,7 +36,7 @@ export function ServeWithUsSection({ communityImage }: ServeWithUsProps) {
           <p className="text-xl text-gray-200 mb-8 leading-relaxed">
             God has given each of us unique talents and abilities. When we use them to serve 
             others, we not only bless our community but also grow in our faith and experience 
-            the joy of being Christ's hands and feet in Dallas.
+            the joy of being Christ's hands and feet in Aglayan.
           </p>
           
           <motion.button

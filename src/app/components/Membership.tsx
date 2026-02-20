@@ -45,7 +45,7 @@ export function Membership() {
             Take the Next Step in Your Faith Journey
           </h2>
           <p className="text-xl text-muted-foreground mb-12 leading-relaxed">
-            Becoming a member of Dallas First SDA means joining a family committed to growing 
+            Becoming a member of Aglayan SDA means joining a family committed to growing 
             together in Christ and serving our community with love and compassion.
           </p>
 

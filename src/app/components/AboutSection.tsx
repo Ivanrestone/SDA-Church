@@ -46,10 +46,10 @@ export function AboutSection({ churchImage }: AboutSectionProps) {
           >
             <p className="text-amber-600 text-sm tracking-widest uppercase mb-4">Our Mission</p>
             <h2 className="text-4xl md:text-5xl font-serif text-slate-800 mb-6">
-              We Are Called to Love Dallas and to Love First
+              We Are Called to Love Aglayan and to Love First
             </h2>
             <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-              At Dallas First SDA Church, we are more than a congregation – we are a family united 
+              At Aglayan SDA Church, we are more than a congregation – we are a family united 
               by faith, hope, and love. Our mission is to share the everlasting gospel of Jesus Christ, 
               minister to our community, and prepare hearts for His soon return.
             </p>

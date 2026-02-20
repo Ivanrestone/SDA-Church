@@ -19,7 +19,7 @@ export function QuickInfo() {
       icon: MapPin,
       title: 'Location',
       subtitle: 'Visit Us',
-      details: ['4009 N. Central Expressway', 'Dallas, Texas 75204'],
+      details: ['345M+4GP', 'Malaybalay City, Bukidnon'],
     },
     {
       icon: Wifi,

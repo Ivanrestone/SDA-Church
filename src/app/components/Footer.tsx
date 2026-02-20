@@ -59,7 +59,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
           {/* Church Info */}
           <div className="lg:col-span-2">
-            <h3 className="text-2xl font-serif mb-6">Dallas First SDA</h3>
+            <h3 className="text-2xl font-serif mb-6">Aglayan SDA</h3>
             <p className="text-white/80 mb-6 leading-relaxed">
               A place to grow, serve, and connect in Christ. Join us every Saturday as we worship 
               together and strengthen our faith community.
@@ -68,7 +68,7 @@ export function Footer() {
             <div className="space-y-3 mb-6">
               <div className="flex items-center gap-3">
                 <MapPin size={18} className="text-amber-400" />
-                <span className="text-white/80">4009 N. Central Expressway<br />Dallas, TX 75204</span>
+                <span className="text-white/80">345M+4GP<br />Aglayan, TX 75204</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone size={18} className="text-amber-400" />
@@ -76,7 +76,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail size={18} className="text-amber-400" />
-                <span className="text-white/80">info@dallasfirstsda.org</span>
+                <span className="text-white/80">info@Aglayanfirstsda.org</span>
               </div>
             </div>
 
@@ -189,7 +189,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 text-center text-white/60 text-sm">
-          <p>© {currentYear} Dallas First Seventh-day Adventist Church. All rights reserved.</p>
+          <p>© {currentYear} Aglayan First Seventh-day Adventist Church. All rights reserved.</p>
           <p className="mt-2">
             Part of the worldwide Seventh-day Adventist Church family
           </p>

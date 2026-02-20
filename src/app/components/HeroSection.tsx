@@ -2,19 +2,19 @@ import { motion } from 'motion/react';
 import { Play, Calendar, BookOpen } from 'lucide-react';
 
 interface HeroSectionProps {
-  dallasImage: string;
+  AglayanImage: string;
   worshipImage: string;
 }
 
-export function HeroSection({ dallasImage, worshipImage }: HeroSectionProps) {
+export function HeroSection({ AglayanImage, worshipImage }: HeroSectionProps) {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
    
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-slate-900/90 z-10" />
         <img
-          src={dallasImage}
-          alt="Dallas skyline"
+          src={AglayanImage}
+          alt="Aglayan skyline"
           className="absolute inset-0 w-full h-full object-cover opacity-40"
         />
         <img
@@ -38,7 +38,7 @@ export function HeroSection({ dallasImage, worshipImage }: HeroSectionProps) {
             transition={{ delay: 0.3, duration: 1 }}
             className="text-amber-400 text-sm md:text-base tracking-widest uppercase mb-4"
           >
-            Dallas First Seventh-day Adventist Church
+            Aglayan First Seventh-day Adventist Church
           </motion.p>
 
           <motion.h1
@@ -56,7 +56,7 @@ export function HeroSection({ dallasImage, worshipImage }: HeroSectionProps) {
             transition={{ delay: 0.7, duration: 0.8 }}
             className="text-2xl md:text-3xl text-amber-300 font-light mb-6 italic"
           >
-            Love Dallas. Love First.
+            Love Aglayan. Love First.
           </motion.p>
 
           <motion.p
@@ -65,8 +65,8 @@ export function HeroSection({ dallasImage, worshipImage }: HeroSectionProps) {
             transition={{ delay: 0.9, duration: 0.8 }}
             className="text-base md:text-lg text-gray-200 mb-10 max-w-2xl mx-auto leading-relaxed"
           >
-            Welcome to Dallas First SDA, where the heart of our city meets the love of Christ. 
-            Whether you're new to Dallas or have lived here for years, you have a place here.
+            Welcome to Aglayan SDA, where the heart of our city meets the love of Christ. 
+            Whether you're new to Aglayan or have lived here for years, you have a place here.
           </motion.p>
 
           <motion.div

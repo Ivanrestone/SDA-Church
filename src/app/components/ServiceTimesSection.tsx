@@ -52,9 +52,9 @@ export function ServiceTimesSection() {
                   <h3 className="text-2xl font-semibold text-slate-800">Location</h3>
                 </div>
                 <p className="text-lg text-slate-700">
-                  4009 N. Central Expressway
+                  345M+4GP
                   <br />
-                  Dallas, Texas 75204
+                  Malaybalay City, Bukidnon
                 </p>
               </div>
             </div>

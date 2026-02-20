@@ -67,10 +67,10 @@ export function About() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <h2 className="text-4xl md:text-5xl text-[#1e3a5f] mb-6" style={{ fontFamily: "'Playfair Display', serif" }}>
-              We Are Called to Love Dallas and to Love First
+              We Are Called to Love Aglayan and to Love First
             </h2>
             <p className="text-[#1a2332] mb-6 leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
-              At Dallas First Seventh-day Adventist Church, we believe in the power of community, 
+              At Aglayan First Seventh-day Adventist Church, we believe in the power of community, 
               faith, and service. Our mission is to share God's love through worship, education, 
               and outreach while fostering a welcoming environment for all.
             </p>

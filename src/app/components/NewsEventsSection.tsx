@@ -18,7 +18,7 @@ export function NewsEventsSection({ youthImage, celebrationImage }: NewsEventsPr
     {
       title: 'Community Service Day',
       date: 'Feb 22, 2026',
-      description: 'Serving our Dallas community with love and compassion',
+      description: 'Serving our Aglayan community with love and compassion',
       image: celebrationImage,
     },
   ];
@@ -40,7 +40,7 @@ export function NewsEventsSection({ youthImage, celebrationImage }: NewsEventsPr
       date: { day: '29', month: 'FEB' },
       title: 'Community Outreach',
       time: '10:00 AM',
-      location: 'Downtown Dallas',
+      location: 'Downtown Aglayan',
     },
   ];
 

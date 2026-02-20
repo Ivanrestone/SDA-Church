@@ -44,7 +44,7 @@ export function BecomeMemberSection() {
             Take the Next Step in Your Faith Journey
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Whether you're exploring faith for the first time or ready to make Dallas First 
+            Whether you're exploring faith for the first time or ready to make Aglayan First 
             your church home, we're here to walk with you every step of the way.
           </p>
         </motion.div>
